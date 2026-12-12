@@ -1,0 +1,7 @@
+[
+  {"email": "hercircle-demo-patient@example.com", "role": "patient", "name": "Maya Demo"},
+  {"email": "hercircle-demo-family@example.com", "role": "family", "name": "Alex Demo"},
+  {"email": "hercircle-demo-clinician@example.com", "role": "clinician", "name": "Dr. Rivera Demo"},
+  {"email": "hercircle-demo-employer@example.com", "role": "employer", "name": "Casey Demo"},
+  {"email": "hercircle-demo-patient-b@example.com", "role": "patient", "name": "Jordan Demo"}
+]

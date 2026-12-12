@@ -1,0 +1,62 @@
+# Secrets: never commit. .env.example stays tracked.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+service-account*.json
+credentials*.json
+
+# Local bot and app data (may hold chat history or tokens)
+.telegram/
+*.sqlite
+*.sqlite3
+*.db
+
+# Node
+node_modules/
+.next/
+next-env.d.ts
+dist/
+build/
+.vercel/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and scratch
+*.log
+tmp/
+
+# Source PDFs and planning docs: keep local, don't publish (the repo is public)
+reads/
+*.pdf
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Local preview settings
+.claude/launch.json
+
+# Snehal's backend and dashboards tooling
+.tools/
+.preflight/
+.pytest_cache/
+*.tsbuildinfo

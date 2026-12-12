@@ -1,0 +1,36 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "check:data": "node scripts/check-data.mjs",
+    "check:adapter": "node scripts/check-adapter.ts"
+  },
+  "dependencies": {
+    "@coinbase/cds-common": "^9.30.1",
+    "@coinbase/cds-icons": "^5.27.0",
+    "@coinbase/cds-lottie-files": "^3.3.4",
+    "@coinbase/cds-utils": "^2.3.5",
+    "@coinbase/cds-web": "^9.30.1",
+    "@coinbase/cds-web-visualization": "^4.0.0",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "framer-motion": "^10.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "_note": "Real output of Snehal's backend (mvp_1) POST /conversations/{id}/finish, Dec 7 2026. Made-up content; demo account id and prompt hashes removed.",
+  "id": "8b090889-32a5-4fe7-9291-b40e9fce9c92",
+  "created_at": "2026-12-07T01:15:54.533804+00:00",
+  "state": "review",
+  "version": 4,
+  "turns": [
+    {
+      "id": "dc633471-4705-4f12-ba85-547b494e8916",
+      "kind": "ordinary",
+      "text": "",
+      "reply": "Hello! I’m the HerCircle AI companion. How have you been feeling today?",
+      "source": "intro"
+    },
+    {
+      "id": "faab5625-518f-44ed-970d-e9b053291ed8",
+      "kind": "ordinary",
+      "text": "Honestly not great. I woke up drenched in night sweats three times this week, and my sleep has been terrible, so I felt foggy at work.",
+      "reply": "I’m sorry you’ve been dealing with night sweats and foggy days. How many hours of sleep are you usually getting each night?",
+      "source": "typed"
+    },
+    {
+      "id": "5873744d-a2b7-4ef1-bb5b-9bed2f81b9df",
+      "kind": "ordinary",
+      "text": "I have also been more irritable with my family, and my knees ache in the morning.",
+      "reply": "I hear the irritability and morning knee aches are tough. On a scale of 0‑10, how would you rate the knee pain when you first get out of bed?",
+      "source": "reviewed_transcript"
+    }
+  ],
+  "observations": [
+    {
+      "label": "night sweats",
+      "onset": null,
+      "timing": "current",
+      "details": null,
+      "turn_id": "faab5625-518f-44ed-970d-e9b053291ed8",
+      "category": "symptom",
+      "duration": null,
+      "evidence": "woke up drenched in night sweats three times this week",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "sleep has been terrible",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "faab5625-518f-44ed-970d-e9b053291ed8",
+      "category": "sleep",
+      "duration": null,
+      "evidence": "my sleep has been terrible",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "foggy at work",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "faab5625-518f-44ed-970d-e9b053291ed8",
+      "category": "cognition",
+      "duration": null,
+      "evidence": "felt foggy at work",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "irritable with my family",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "5873744d-a2b7-4ef1-bb5b-9bed2f81b9df",
+      "category": "mood",
+      "duration": null,
+      "evidence": "more irritable with my family",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "knees ache in the morning",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "5873744d-a2b7-4ef1-bb5b-9bed2f81b9df",
+      "category": "symptom",
+      "duration": null,
+      "evidence": "my knees ache in the morning",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    }
+  ]
+}

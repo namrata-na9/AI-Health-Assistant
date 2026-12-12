@@ -1,0 +1,170 @@
+[
+  {
+    "id": "fundamentals",
+    "category": "Foundations",
+    "title": "Menopause fundamentals",
+    "text": "Menopause is a stage of life. Experiences vary widely, so leave room for the person to describe her own experience.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-basics",
+    "reading_minutes": 1,
+    "related": [
+      "stages",
+      "myths"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "stages",
+    "category": "Foundations",
+    "title": "Perimenopause and menopause",
+    "text": "Perimenopause is the transition around the final period. Menopause is generally recognized after 12 months without a period when another cause does not explain it.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-basics",
+    "reading_minutes": 1,
+    "related": [
+      "fundamentals",
+      "changes"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "changes",
+    "category": "Foundations",
+    "title": "Hormonal and physical changes",
+    "text": "Hormonal changes during the transition can coincide with changes in bleeding patterns and physical symptoms. An individual symptom can have several explanations.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-basics",
+    "reading_minutes": 1,
+    "related": [
+      "temperature",
+      "evaluation"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "temperature",
+    "category": "Symptoms",
+    "title": "Hot flashes and night sweats",
+    "text": "Sudden warmth or sweating can feel disruptive, including at night. Ask whether changing the room temperature or offering lighter bedding would help.",
+    "source_url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+    "reading_minutes": 1,
+    "related": [
+      "sleep",
+      "practical"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "sleep",
+    "category": "Symptoms",
+    "title": "Sleep and fatigue",
+    "text": "Sleep can be disrupted during the transition. Fatigue has multiple possible causes. Ask whether she would appreciate a quiet break or a change in plans.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+    "reading_minutes": 1,
+    "related": [
+      "temperature",
+      "evaluation"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "mood",
+    "category": "Symptoms",
+    "title": "Mood, memory and concentration",
+    "text": "Some people report mood changes or difficulty concentrating. Leave room for stress, sleep and other influences, and ask what would feel supportive.",
+    "source_url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/symptoms/",
+    "reading_minutes": 1,
+    "related": [
+      "communication",
+      "sleep"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "communication",
+    "category": "Relationships",
+    "title": "Listening and communication",
+    "text": "Ask whether she wants to be heard, wants ideas, or would prefer space. Listen to her account and take her concerns seriously.",
+    "source_url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/",
+    "reading_minutes": 1,
+    "related": [
+      "intimacy",
+      "practical"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "intimacy",
+    "category": "Relationships",
+    "title": "Intimacy, comfort and boundaries",
+    "text": "Changes in comfort or interest are personal. Ask permission to talk, respect boundaries, and give her room to decide whether to seek professional advice.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-symptoms-and-relief",
+    "reading_minutes": 1,
+    "related": [
+      "communication",
+      "treatments"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "treatments",
+    "category": "Care",
+    "title": "Understanding treatment options",
+    "text": "Options can include hormone therapy, nonhormonal approaches and support directed at particular symptoms. A clinician can discuss benefits, risks and individual preferences.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-treatment",
+    "reading_minutes": 1,
+    "related": [
+      "evaluation",
+      "intimacy"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "practical",
+    "category": "Relationships",
+    "title": "Offer help without taking over",
+    "text": "Offer something specific and easy to decline. Flexible plans, a quieter evening or listening without advice can be useful options when she welcomes them.",
+    "source_url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/",
+    "reading_minutes": 1,
+    "related": [
+      "communication",
+      "sleep"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "evaluation",
+    "category": "Care",
+    "title": "When to encourage professional advice",
+    "text": "Encourage qualified care when symptoms worry her or interfere with daily life. Ask whether help arranging an appointment would be welcome.",
+    "source_url": "https://www.nhs.uk/conditions/menopause-and-perimenopause/",
+    "reading_minutes": 1,
+    "related": [
+      "treatments",
+      "changes"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  },
+  {
+    "id": "myths",
+    "category": "Foundations",
+    "title": "Common menopause myths",
+    "text": "Experiences differ. Menopause is not an explanation for every symptom or conflict. Ask about individual needs and leave clinical questions to qualified care.",
+    "source_url": "https://womenshealth.gov/menopause/menopause-basics",
+    "reading_minutes": 1,
+    "related": [
+      "fundamentals",
+      "mood"
+    ],
+    "source_checked_on": "2026-12-06",
+    "clinical_review": "Pending"
+  }
+]

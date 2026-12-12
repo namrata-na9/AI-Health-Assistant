@@ -1,0 +1,27 @@
+version: 1
+stt_model: whisper-large-v3-turbo
+llm_model: openai/gpt-oss-120b
+tts_provider: cartesia
+cartesia_model: sonic-3.6
+cartesia_first_audio_timeout_seconds: 5
+tts_model: canopylabs/orpheus-v1-english
+voice: autumn
+conversation:
+  max_audio_seconds: 30
+  max_audio_bytes: 5242880
+  max_input_tokens: 4000
+  recent_turns: 6
+  recent_confirmed_records: 5
+  max_tts_characters: 200
+  provider_timeout_seconds: 25
+  stt_requests_per_minute: 12
+  turns_per_minute: 12
+  tts_requests_per_minute: 12
+  # Fewer numbers: at most one plain-words question about impact, never a 0–10 scale
+  clarify_questions_max: 1
+  ask_frequency: false
+  # "Want to stop here and pick this up later?" when she's tired or needs to go
+  offer_pause: true
+  close_after_anything_else: true  # once she answers "anything else?", Sol closes ("I'll check in again soon")
+  min_questions: 3   # real follow-ups before "anything else?"
+  max_questions: 10  # follow-up questions in one check-in, at most

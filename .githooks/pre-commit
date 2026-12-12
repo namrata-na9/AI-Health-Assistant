@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Blocks commits that include .env files or text that looks like an API key.
+# Turn on once per clone:  git config core.hooksPath .githooks
+# Emergency override (only if it's a false alarm):  git commit --no-verify
+
+fail=0
+staged=$(git diff --cached --name-only --diff-filter=ACM)
+
+for f in $staged; do
+  case "$(basename "$f")" in
+    .env.example) ;;
+    .env|.env.*|*.pem|*.key)
+      echo "BLOCKED: $f looks like a secrets file. Unstage it: git restore --staged \"$f\""
+      fail=1 ;;
+  esac
+done
+
+# Common key shapes (any case): sk-/sk_ (OpenAI, Cartesia), gsk_ (Groq), sb_secret_ (Supabase), JWTs,
+# Telegram bot tokens, AKIA..., ghp_..., AIza..., xox?-..., private key blocks.
+pattern='((^|[^A-Za-z0-9_])sk[-_][A-Za-z0-9_-]{20,}|gsk_[A-Za-z0-9]{20,}|sb_(secret|publishable)_[A-Za-z0-9_-]{10,}|eyJ[A-Za-z0-9_-]{20,}\.eyJ[A-Za-z0-9_-]{20,}|[0-9]{8,10}:[A-Za-z0-9_-]{35}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|AIza[0-9A-Za-z_-]{35}|xox[abpr]-[A-Za-z0-9-]{10,}|-----BEGIN [A-Z ]*PRIVATE KEY-----)'
+# Env-style NAME_KEY=value / TOKEN=value / SECRET=value / PASSWORD=value lines with a real value.
+# Case-sensitive (upper-case names), so code like `token = config.bot_token` isn't flagged.
+assign='[A-Z_]*(API_KEY|SECRET|TOKEN|PASSWORD)[A-Z_]*[[:space:]]*[=:][[:space:]]*["'\'']?[A-Za-z0-9_./+:-]{16,}'
+added=$(git diff --cached -U0 --diff-filter=ACM -- . ':(exclude).githooks/pre-commit' | grep '^+' | grep -v '^+++')
+hits=$( { echo "$added" | grep -Ei "$pattern"; echo "$added" | grep -E "$assign"; } | sort -u)
+if [ -n "$hits" ]; then
+  echo "BLOCKED: staged changes contain something that looks like a secret:"
+  echo "$hits" | cut -c1-120
+  fail=1
+fi
+
+if [ $fail -ne 0 ]; then
+  echo "Move secrets into .env (not committed) and try again."
+  exit 1
+fi

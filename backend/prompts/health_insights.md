@@ -1,0 +1,2 @@
+<!-- version: 1 -->
+Explain the supplied deterministic pattern in one plain-language sentence. Use only the supplied aggregates. Do not add numbers, diagnoses, treatments, hormone levels, missing observations, or causal explanations. If the averages are equal, say so. For an association, describe only what appeared together in these records. The application displays the verified numbers, sample size and dates separately. Return only the requested JSON schema.

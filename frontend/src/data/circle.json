@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1",
+  "note": "Made-up supporters for the demo persona Maya. Not real people.",
+  "supporters": [
+    { "id": "sup_sam", "name": "Sam", "relationship": "Partner", "level": "dashboard", "status": "connected", "channel": "sms", "can_report": true, "paused": false, "invited_at": "2026-11-12", "connected_at": "2026-11-12" },
+    { "id": "sup_lena", "name": "Lena", "relationship": "Sister", "level": "overview", "status": "connected", "channel": "link", "can_report": false, "paused": false, "invited_at": "2026-11-20", "connected_at": "2026-11-21" },
+    { "id": "sup_jordan", "name": "Jordan", "relationship": "Friend", "level": "overview", "status": "pending", "channel": "link", "can_report": false, "paused": false, "invited_at": "2026-12-05", "connected_at": null }
+  ],
+  "reports": [
+    { "id": "rep_001", "supporter_id": "sup_sam", "text": "She was up a couple of nights around 3am and seemed wiped out the next day", "received_at": "2026-12-01", "via": "sms", "status": "pending", "reviewed_at": null }
+  ]
+}

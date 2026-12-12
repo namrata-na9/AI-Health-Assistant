@@ -1,0 +1,97 @@
+{
+  "_note": "One real live check-in recorded from Snehal's backend (mvp_1) on Dec 7 2026, the on-stage backup for replay mode. Made-up content (Maya is not a real person), spoken with macOS text-to-speech and transcribed by the backend. Demo account id and prompt hashes removed. Sol's opening line was renamed from HerCircle to Sol by hand (its recorded audio was removed so voice and text match).",
+  "id": "ecc9503d-db99-4102-ad94-ae0c5cc82021",
+  "version": 6,
+  "state": "review",
+  "turns": [
+    {
+      "id": "e5e00896-197c-4f1c-bd68-51c49f821f77",
+      "kind": "ordinary",
+      "text": "",
+      "reply": "Hi, I’m Sol, your AI companion. How have you been feeling today?",
+      "source": "intro"
+    },
+    {
+      "id": "2531d64b-505f-4b02-914a-3eeb63021bc1",
+      "kind": "ordinary",
+      "text": "Kind of a rough week, honestly. I had night sweats three nights in a row, and I felt exhausted the next day.",
+      "reply": "I'm sorry it's been tough. How many hours of sleep are you getting each night?",
+      "source": "reviewed_transcript"
+    },
+    {
+      "id": "a3ba5b3a-3cf3-4817-b34d-4a28b0395160",
+      "kind": "ordinary",
+      "text": "Maybe 5 hours. The night sweats wake me up around 3 and then my sleep is broken for the rest of the night.",
+      "reply": "I hear you—only about 5 hours with interruptions. How are those night sweats affecting your energy during the day?",
+      "source": "reviewed_transcript"
+    },
+    {
+      "id": "35c59f44-6c06-4a62-b421-ce699f8f8468",
+      "kind": "ordinary",
+      "text": "Work is the hardest part. I have brain fog in meetings and lose my train of thought. And I have been irritable with my kids, which is not like me.",
+      "reply": "I hear how exhausting that’s been. Is the irritability affecting your relationship with your kids?",
+      "source": "reviewed_transcript"
+    },
+    {
+      "id": "e6c3e60c-24e9-4daa-8d67-356dea5bf172",
+      "kind": "ordinary",
+      "text": "A little. I feel guilty after. I also skipped my evening walks this week because I was too tired.",
+      "reply": "I hear the guilt and fatigue from missing walks. Have you noticed any ways that the irritability affects your mood later in the day?",
+      "source": "reviewed_transcript"
+    }
+  ],
+  "observations": [
+    {
+      "label": "night sweats",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "2531d64b-505f-4b02-914a-3eeb63021bc1",
+      "category": "symptom",
+      "duration": null,
+      "evidence": "I had night sweats three nights in a row",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "brain fog",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "35c59f44-6c06-4a62-b421-ce699f8f8468",
+      "category": "symptom",
+      "duration": null,
+      "evidence": "I have brain fog in meetings",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    },
+    {
+      "label": "guilt",
+      "onset": null,
+      "timing": "unknown",
+      "details": null,
+      "turn_id": "e6c3e60c-24e9-4daa-8d67-356dea5bf172",
+      "category": "mood",
+      "duration": null,
+      "evidence": "I feel guilty after",
+      "presence": "present",
+      "severity": null,
+      "frequency": null,
+      "severity_scale": null
+    }
+  ],
+  "created_at": "2026-12-07T01:48:37.053915+00:00",
+  "finish_phrase": "That's all for today.",
+  "listen_ms": [
+    6372,
+    5716,
+    8129,
+    5906,
+    1400
+  ],
+  "has_audio": true
+}
